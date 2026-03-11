@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Multiplication with Undefined Value</title>
+</head>
+<body>
+    <h1>Multiplication Example</h1>
+    <p>Results:</p>
+    <div id="output"></div>
+
+    <script>
+        function multiply(a, b) {
+            // If b is undefined, set it to 1 or handle accordingly
+            if (b === undefined) {
+                b = 1;
+            }
+            return a * b;
+        }
+
+        // Get the output div
+        const outputDiv = document.getElementById('output');
+
+        // Example usage
+        outputDiv.innerHTML += "<p>5 * 2 = " + multiply(5, 2) + "</p>"; // 10
+        outputDiv.innerHTML += "<p>5 * undefined = " + multiply(5) + "</p>"; // 5 (since undefined becomes 1)
+    </script>
+</body>
+</html>
